@@ -289,7 +289,7 @@ header .brand-stack .brand-logo-symbol{
 @media(max-width:365px){header .brand-stack{--brand-width:106px}}
 
 /* Crossfade into a pre-rendered pearl gradient, including in file previews. */
-header .brand-stack::after{content:"";position:absolute;left:0;top:6%;height:88%;aspect-ratio:1;pointer-events:none;background:url('assets/web/aron-symbol-pearl.png') center / contain no-repeat;opacity:calc(var(--symbol-progress,0) * var(--glass-depth,0));transition:opacity .22s ease-out}
+header .brand-stack::after{content:"";position:absolute;left:0;top:6%;height:88%;aspect-ratio:1;pointer-events:none;background:url('aron-symbol-pearl.png') center / contain no-repeat;opacity:calc(var(--symbol-progress,0) * var(--glass-depth,0));transition:opacity .22s ease-out}
 header .brand-stack .brand-logo-symbol{opacity:var(--symbol-progress,0);filter:none}
 
 /* Keep the contact action proportional to the compact navigation. */

@@ -681,3 +681,241 @@ footer.business-footer::before{display:none}
  .hero-actions{margin-top:18px}.hero-note{margin-top:16px}
  .hero-trust{bottom:18px}
 }
+/* Theme control: drawn icons, an explicit choice, and dark by default. */
+header .magnet{display:flex;align-items:center;gap:12px}
+.theme-toggle{display:grid;place-items:center;width:38px;height:38px;flex-shrink:0;border:1px solid #dfe5ed;border-radius:50%;background:#f4f7fb;color:#657389;transition:background .2s,border-color .2s,color .2s;touch-action:manipulation}
+.theme-toggle svg{width:18px;height:18px}
+.theme-toggle:hover{background:#e8eff9;border-color:#bdcfe7;color:#246bd1}
+.theme-toggle .theme-sun{display:none}
+[data-theme="dark"] .theme-toggle .theme-sun{display:block}
+[data-theme="dark"] .theme-toggle .theme-moon{display:none}
+header.scrolled .theme-toggle{border-color:#ffffff30;background:#ffffff10;color:#edf3ff}
+@media(max-width:760px){header .magnet{gap:8px}.theme-toggle{width:44px;height:44px}}
+@media(max-width:480px){header .magnet>.pill{display:none}}
+
+/* Deep slate surfaces, cool blue light, and the original brand gradients. */
+:root[data-theme="dark"]{--ink:#e7edf7;--paper:#0d121c;--hot:#83b4ff;color-scheme:dark}
+[data-theme="dark"] body{background:#0d121c;color:#e7edf7}
+[data-theme="dark"] :focus-visible{outline-color:#99c4ff}
+[data-theme="dark"] header,[data-theme="dark"] header.scrolled{background:rgb(var(--header-tone,16) calc(var(--header-tone,16) + 4) calc(var(--header-tone,16) + 13) / calc(1 - .24 * var(--glass-depth,0)));color:#eef3fb;border-color:#b4c9f212;box-shadow:0 8px 32px rgb(0 0 0 / calc(.2 * var(--glass-depth,0)))}
+[data-theme="dark"] header nav,[data-theme="dark"] header.scrolled nav{color:#b6c3d6}
+[data-theme="dark"] header nav a:hover{color:#fff}
+[data-theme="dark"] header .brand-stack .brand-logo{opacity:0}
+[data-theme="dark"] header .brand-stack .brand-logo-light{opacity:calc(1 - var(--symbol-progress,0))}
+[data-theme="dark"] header .brand-stack .brand-logo-symbol{opacity:var(--symbol-progress,0)}
+[data-theme="dark"] header .magnet .pill{background:color-mix(in srgb,#347cef,#ffffff12 calc(var(--glass-depth,0) * 100%));border-color:color-mix(in srgb,#448aff,#ffffff38 calc(var(--glass-depth,0) * 100%));color:#fff}
+[data-theme="dark"] .theme-toggle{background:#ffffff08;border-color:#b3caee26;color:#c1d0e5}
+[data-theme="dark"] .theme-toggle:hover{background:#ffffff13;border-color:#93b7ec66;color:#fff}
+[data-theme="dark"] .hero{background:radial-gradient(ellipse at 50% 70%,#25487932,transparent 65%)}
+[data-theme="dark"] h1 span{color:#b3cfff}
+[data-theme="dark"] .hero h1 .gradient-word{background-image:linear-gradient(135deg,#a4caff,#74a7ff 55%,#a7c7ff)}
+[data-theme="dark"] .hero-description{color:#a1aec2}
+[data-theme="dark"] .hero-note,[data-theme="dark"] .hero .micro{color:#8e9db3}
+[data-theme="dark"] .hero-actions .text-link{background:linear-gradient(135deg,#ffffff0e,#4b7fbd18);border-color:#86ade13b;color:#b5d3ff;box-shadow:inset 0 1px 0 #ffffff08,0 3px 12px #0000000c}
+[data-theme="dark"] .hero-actions .text-link:hover{background:#7398d023;border-color:#94b7eb66}
+[data-theme="dark"] .hero-trust>p{color:#7d8ca2}
+[data-theme="dark"] .trust-logos{color:#a3b0c3}
+[data-theme="dark"] .trust-clean{filter:brightness(0) invert(1);opacity:.67}
+[data-theme="dark"] .trust-vko{filter:grayscale(1) brightness(0) invert(1);opacity:.65}
+[data-theme="dark"] #rackvidd{background:linear-gradient(135deg,#111a28,#101724);border-color:#25334a80}
+[data-theme="dark"] #rackvidd .reach-card{background:#151f2f;border-color:#2b3c536e;box-shadow:none}
+[data-theme="dark"] .reach-card::before{background:radial-gradient(ellipse at 100% 0%,#3b6ea41c,transparent 65%)}
+[data-theme="dark"] #rackvidd .stats p{color:#9eacc2}
+[data-theme="dark"] #format{background:#0d121c}
+[data-theme="dark"] .services article{background:#121c2a;border-color:#293a527d}
+[data-theme="dark"] .services p{color:#a3b1c6}
+[data-theme="dark"] .services a{color:#8dbbff}
+[data-theme="dark"] .short-showcase{background:linear-gradient(135deg,#1c2c45,#203652)}
+[data-theme="dark"] .service-example{border-color:#9cbbde7a;box-shadow:0 6px 16px #0004}
+[data-theme="dark"] .services .art{background:#192c43;color:#8ab9ff}
+[data-theme="dark"] .services article:nth-child(2) .art{background:#152e29;color:#82cda5}
+[data-theme="dark"] .services article:nth-child(3) .art{background:#28213c;color:#baa0ec}
+[data-theme="dark"] #kontakt{background:#0d121c}
+[data-theme="dark"] .contact-card{background:linear-gradient(125deg,#17263b,#142031);border-color:#3851746b}
+[data-theme="dark"] #kontakt .contact-info p{color:#a5b3c8}
+[data-theme="dark"] .contact-availability{color:#96a7bf}
+[data-theme="dark"] #kontakt .email{background:linear-gradient(135deg,#ffffff09,#81a9e408);border-color:#648dc53d;box-shadow:inset 0 1px 0 #ffffff08;color:#a6caff}
+[data-theme="dark"] #kontakt .email:hover{background:#729ce51a;border-color:#87adeb77}
+[data-theme="dark"] #kontakt .copy-status{color:#8294af}
+[data-theme="dark"] #kontakt .contact-brand-ring{border-color:#6e9ce76e;background:radial-gradient(ellipse,#4a85df28,transparent 70%)}
+[data-theme="dark"] #faq .faq-heading p,[data-theme="dark"] #faq details p{color:#9baac0}
+[data-theme="dark"] #faq details{border-color:#2a384e}
+[data-theme="dark"] #faq summary:after{color:#8dbbff}
+[data-theme="dark"] footer.business-footer{background:#101824;color:#8292aa;border-color:#28374d}
+[data-theme="dark"] .business-footer-inner a{color:#a1b5d2}
+[data-theme="dark"] .business-footer-inner a:hover{color:#c5ddff}
+@media(max-width:760px){
+ [data-theme="dark"] header #toggle,[data-theme="dark"] header.scrolled #toggle{background:#ffffff0b;color:#dce7f8}
+ [data-theme="dark"] header.open nav,[data-theme="dark"] header.scrolled.open nav{background:#182437f5;color:#e2ebf9;border-color:#8cadd534;box-shadow:0 18px 35px #0003}
+}
+
+/* Match the initial header paint to the default theme before scroll sync runs. */
+[data-theme="dark"] header{--header-tone:16}
+
+/* Keep the exact brand blue and logo gradient in either theme. */
+[data-theme="dark"] .hero h1>span{color:#1967d2}
+[data-theme="dark"] .hero h1 .gradient-word{background-image:linear-gradient(135deg,#70adff 0%,#488cf9 43%,#326cf4 76%,#7aafff 100%)}
+
+/* Crossfade complete page snapshots so gradients and glass fade together. */
+::view-transition-group(root){animation-duration:.65s}
+::view-transition-image-pair(root){isolation:isolate}
+::view-transition-old(root){animation:theme-page-fade .65s cubic-bezier(.22,.6,.35,1) both;mix-blend-mode:normal;z-index:2}
+::view-transition-new(root){animation:none;mix-blend-mode:normal;z-index:1}
+@keyframes theme-page-fade{from{opacity:1}to{opacity:0}}
+.theme-fading body,.theme-fading header,.theme-fading nav,.theme-fading section,.theme-fading article,.theme-fading h1,.theme-fading h2,.theme-fading h3,.theme-fading p,.theme-fading span,.theme-fading a,.theme-fading button,.theme-fading .contact-card,.theme-fading .reach-card,.theme-fading footer{transition:background-color .65s ease,color .65s ease,border-color .65s ease,box-shadow .65s ease!important}
+
+/* Lift the solid headline blue on dark surfaces; preserve the word gradient. */
+[data-theme="dark"] .hero h1>span{color:#79adff}
+
+/* A short, one-time nudge beside the theme control. */
+.theme-control{position:relative;display:inline-flex;align-items:center;flex-shrink:0}
+.theme-hint{position:absolute;z-index:60;right:0;top:calc(100% + 12px);display:flex;align-items:center;gap:8px;padding:7px 8px 7px 13px;border:1px solid #dce5f2;border-radius:11px;background:#fffffff5;box-shadow:0 6px 22px #213c6415;color:#52637c;font:400 12px/1.4 "Segoe UI",Arial,sans-serif;white-space:nowrap;opacity:0;transform:translateY(-4px);transition:opacity .2s ease,transform .2s ease;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.theme-hint[hidden]{display:none}
+.theme-hint.is-visible{opacity:1;transform:translateY(0)}
+.theme-hint-close{display:grid;place-items:center;width:28px;height:28px;border-radius:7px;color:inherit;background:transparent;flex-shrink:0}
+.theme-hint-close:hover{background:#6384b215}
+.theme-hint-close svg{width:12px;height:12px}
+[data-theme="dark"] .theme-hint{background:#1c2a3ef5;color:#c0d0e7;border-color:#58749c4d;box-shadow:0 6px 22px #0003}
+[data-theme="dark"] .theme-hint-close:hover{background:#ffffff0b}
+
+/* Extend the services with the creative partnership behind the tools. */
+.content-partner{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:start;border-top:1px solid #e3eaf3;margin-top:48px;padding-top:38px}
+.content-partner h3{margin:0;font:500 clamp(25px,2.7vw,36px)/1.25 "Segoe UI",Arial,sans-serif;letter-spacing:-1.1px;max-width:17em;text-wrap:balance}
+.partner-copy p{font-size:15px;line-height:1.8;color:#657185;margin:0;max-width:34em}
+.partner-copy p+p{margin-top:14px}
+[data-theme="dark"] .content-partner{border-color:#2a384e}
+[data-theme="dark"] .partner-copy p{color:#a3b1c6}
+/* Distinct headline treatments: a clear blue phrase and a brighter logo gradient. */
+[data-theme="dark"] .hero h1>span{color:#5b97ef}
+[data-theme="dark"] .hero h1 .gradient-word{background-image:linear-gradient(125deg,#b6d7ff 0%,#91bdff 40%,#71a2ff 72%,#c2dfff 100%)}
+@media(max-width:760px){
+ .content-partner{grid-template-columns:1fr;gap:18px;margin-top:32px;padding-top:28px}
+ .content-partner h3{font-size:27px;line-height:1.3;letter-spacing:-.7px;max-width:20em}
+ .partner-copy p{font-size:14px;line-height:1.75;max-width:none}
+ .partner-copy p+p{margin-top:12px}
+}
+
+/* Lead with the partnership, with room for its fuller introduction. */
+.hero{padding-top:64px;padding-bottom:136px}
+.hero-description{max-width:740px;font-size:17px;line-height:1.75;text-wrap:pretty}
+.hero h1 .gradient-word{background-image:linear-gradient(125deg,#78aaff 0%,#4382f5 55%,#6ca3ff 100%)}
+[data-theme="dark"] .hero h1>span{color:#75a8f3}
+[data-theme="dark"] .hero h1 .gradient-word{background-image:linear-gradient(125deg,#89b5ff 0%,#4f8dff 55%,#7baaff 100%)}
+@media(max-width:760px){
+ .hero{padding-top:32px;padding-bottom:118px}
+ .hero-description{font-size:15px;line-height:1.7;max-width:40em}
+ .hero h1{font-size:clamp(34px,9vw,54px);line-height:1.13}
+}
+@media(max-width:365px) and (max-height:650px){
+ .hero{padding-top:24px;padding-bottom:110px}
+ .hero h1{font-size:32px;margin-top:8px;margin-bottom:16px}
+ .hero-description{font-size:14px;line-height:1.6}
+}
+
+/* A pearl-white route to the AI explanation, without making it the main CTA. */
+header .ai-link{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:10px 15px;border:1px solid #d5e0ef;border-radius:8px;white-space:nowrap;background:linear-gradient(125deg,#fff 0%,#e9f1fb 40%,#d6e5f7 72%,#fff 100%);box-shadow:inset 0 1px 0 #fff,0 2px 8px #2b4a7310;color:#3e587b;font:600 12px/1.5 "Segoe UI",Arial,sans-serif;letter-spacing:0;transition:filter .2s ease,box-shadow .2s ease;touch-action:manipulation}
+header .ai-link:hover{filter:brightness(1.04);box-shadow:inset 0 1px 0 #fff,0 3px 12px #5d8bce25}
+.ai-link-short{display:none}
+[data-theme="dark"] header .ai-link{background:linear-gradient(125deg,#ffffff 0%,#e3edfc 42%,#c2d7f0 73%,#f7fbff 100%);border-color:#e4eeffba;color:#354b6d;box-shadow:inset 0 1px 0 #fff,0 2px 10px #00000012}
+@media(min-width:761px){header{grid-template-columns:auto minmax(0,1fr) auto;gap:24px}header nav{justify-self:center}}
+@media(max-width:1000px){header .ai-link{width:44px;min-height:44px;padding:0;border-radius:10px;font-size:12px}.ai-link-long{display:none}.ai-link-short{display:inline}}
+@media(min-width:761px) and (max-width:1000px){header nav{gap:16px;font-size:13px}}
+#faq-ai{scroll-margin-block:110px 40px}
+
+/* Iridescent pearl: a little more color, with a quiet readable center. */
+header .ai-link,[data-theme="dark"] header .ai-link{
+ background:linear-gradient(115deg,#fff8eb 0%,#f7e6ff 20%,#dddfff 39%,#d1efff 58%,#e0fff4 76%,#fff0f8 100%);
+ border-color:#eff1ffc9;
+ color:#3e4268;
+ box-shadow:inset 0 1px 0 #ffffffeb,inset 0 -1px 0 #a9a0d52e,0 2px 12px #a18bde25;
+ background-size:150% 150%;background-position:30% 50%;
+ transition:background-position .6s ease,filter .2s ease,box-shadow .3s ease;
+}
+header .ai-link:hover,[data-theme="dark"] header .ai-link:hover{
+ background-position:90% 50%;filter:brightness(1.02);
+ box-shadow:inset 0 1px 0 #fff,0 3px 17px #9baaf23b;
+}
+#faq #faq-ai{position:relative;isolation:isolate;border-radius:14px;transition:padding .35s ease,margin .35s ease,border-color .35s ease}
+#faq #faq-ai::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;pointer-events:none;opacity:0;background:linear-gradient(120deg,#f9ecff88,#e7edffb3 36%,#ddf5ff9c 65%,#eefbf09c 82%,#ffeff88c);box-shadow:inset 0 0 0 1px #cabee763,inset 0 1px 0 #fff;transition:opacity .35s ease}
+#faq #faq-ai[open]{margin-top:12px;padding:0 20px 2px;border-bottom-color:transparent}
+#faq #faq-ai[open]::before{opacity:1}
+#faq #faq-ai[open] summary{color:#454879}
+#faq #faq-ai[open] summary::after{color:#9980c8}
+#faq #faq-ai[open] p{color:#62708a;margin-right:0}
+[data-theme="dark"] #faq #faq-ai::before{background:linear-gradient(120deg,#49334b70,#30365c85 35%,#244c5d73 64%,#2c514a59 82%,#51384b5c);box-shadow:inset 0 0 0 1px #b0b4e54d,inset 0 1px 0 #eedcff26}
+[data-theme="dark"] #faq #faq-ai[open] summary{color:#e5ddff}
+[data-theme="dark"] #faq #faq-ai[open] summary::after{color:#c3b0f3}
+[data-theme="dark"] #faq #faq-ai[open] p{color:#b9c5db}
+@media(max-width:760px){#faq #faq-ai[open]{padding-inline:16px}}
+
+header .ai-link{font-size:14px;font-weight:600;line-height:1.6}
+@media(max-width:1000px){header .ai-link{font-size:12px}}
+
+/* Match the contact button's progressive compaction inside the floating menu. */
+header .ai-link{
+ font-size:calc(14px - 1px * var(--pill-depth,0));
+ padding-block:calc(11px - 3px * var(--pill-depth,0));
+ padding-inline:calc(20px - 4px * var(--pill-depth,0));
+ min-height:0;
+ transition:background-position .6s ease,filter .2s ease,box-shadow .3s ease,font-size .12s linear,padding .12s linear;
+}
+@media(max-width:1000px){header .ai-link{font-size:12px;width:44px;min-height:44px;padding:0}}
+
+/* Keep the collapsed AI row consistent with the rest of the FAQ. */
+#faq #faq-ai{border-radius:0}
+#faq #faq-ai[open]{border-radius:14px}
+
+/* Pearl lettering on AI, without changing the question row layout. */
+#faq .faq-ai-word{
+ background:linear-gradient(115deg,#9275b1 0%,#8c83c7 25%,#6399bd 53%,#599b8d 76%,#b57b9e 100%);
+ background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;
+}
+[data-theme="dark"] #faq .faq-ai-word{
+ background-image:linear-gradient(115deg,#fff8eb 0%,#f7e6ff 20%,#dddfff 39%,#d1efff 58%,#e0fff4 76%,#fff0f8 100%);
+}
+@media(forced-colors:active){#faq .faq-ai-word{background:none;-webkit-text-fill-color:currentColor}}
+
+/* Clearer iridescent color only while the AI question is collapsed. */
+#faq #faq-ai:not([open]) .faq-ai-word{
+ background-image:linear-gradient(110deg,#b34ec7 0%,#7861df 30%,#348cbb 60%,#328f80 80%,#be589e 100%);
+ background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;
+}
+[data-theme="dark"] #faq #faq-ai:not([open]) .faq-ai-word{
+ background-image:linear-gradient(110deg,#f3a9ed 0%,#b4a1ff 30%,#83ceff 60%,#9ce5d2 80%,#f0aaca 100%);
+}
+#faq #faq-ai[open] .faq-ai-word{background:none;color:inherit;-webkit-text-fill-color:currentColor}
+@media(forced-colors:active){#faq #faq-ai:not([open]) .faq-ai-word{background:none;-webkit-text-fill-color:currentColor}}
+
+#faq #faq-ai:not([open]) .faq-ai-word{font-weight:700}
+
+/* Put the limited longform offer first, with practical contact details below. */
+.contact-offer{margin-top:24px;padding:17px 19px;border:1px solid #769fdf4d;border-radius:12px;background:linear-gradient(120deg,#4c85db16,#78a6ed0a);box-shadow:inset 0 1px 0 #b0d1ff0b}
+.contact-offer>span{display:block;font-size:12px;line-height:1.5;color:#a6bad6;margin-bottom:6px}
+.contact-offer strong{display:block;font-size:23px;font-weight:600;line-height:1.35;letter-spacing:-.6px;color:#b4d2ff}
+.contact-next{padding-top:27px}
+#kontakt .contact-next p{margin:0 0 18px;font-size:14px;line-height:1.75}
+@media(max-width:760px){
+ .contact-offer{margin-top:20px;padding:16px}
+ .contact-offer strong{font-size:21px}
+ .contact-next{padding-top:24px}
+ #kontakt .contact-next p{font-size:14px;margin-bottom:17px}
+}
+
+/* A compact pearl label, in the same family as the AI button. */
+.contact-offer{display:inline-block;width:fit-content;max-width:100%;margin-top:20px;padding:8px 12px;border:1px solid #eff1ffc9;border-radius:8px;background:linear-gradient(115deg,#fff8eb 0%,#f7e6ff 20%,#dddfff 39%,#d1efff 58%,#e0fff4 76%,#fff0f8 100%);box-shadow:inset 0 1px 0 #ffffffeb,0 2px 10px #a18bde15;color:#3e4268;font-size:12px;font-weight:600;line-height:1.5;letter-spacing:0}
+.contact-next{padding-top:24px}
+@media(max-width:760px){.contact-offer{margin-top:18px;padding:8px 11px;font-size:11px}.contact-next{padding-top:22px}}
+
+/* Clear pearl glass, matching the email field's transparency. */
+.contact-offer{background:linear-gradient(115deg,#edb8fa12 0%,#bdb7ff10 32%,#b1e6f510 60%,#b9efd612 80%,#f2badc10 100%);border-color:#d6c6ed38;box-shadow:inset 0 1px 0 #f6e8ff0d;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#d8cde9}
+
+/* A brief pearl sheen confirms arrival from the free-editing CTA. */
+.contact-card{isolation:isolate}
+.contact-arrival-glow{position:absolute;inset:0;z-index:0;border-radius:inherit;pointer-events:none;opacity:0;background:linear-gradient(110deg,transparent 10%,#aaceff0a 28%,#dcecff35 45%,#f0d7ff26 55%,#c6f2e710 72%,transparent 90%)}
+#kontakt .contact-body{position:relative;z-index:1}
+
+/* Illuminate the whole contact card together, with no directional sweep. */
+.contact-arrival-glow{background:linear-gradient(115deg,#c7dcff29 0%,#e0d1ff2e 40%,#c9e5ff29 72%,#d1f0e629 100%);box-shadow:inset 0 0 0 1px #dce8ff55}
+
+/* Let the panel catch cool light rather than flashing a white layer. */
+.contact-arrival-glow{background:radial-gradient(ellipse at 50% 0%,#6ca3ff22,#4887e80b 55%,transparent 90%),linear-gradient(120deg,#446fb505,#b9a2ff08 48%,#446fb505);box-shadow:none}
